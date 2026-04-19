@@ -1,12 +1,1 @@
-__pycache__/
-archive/
-.omx/
-.clawd-agents/
-# Claude Code local artifacts
-.claude/settings.local.json
-.claude/sessions/
-# Claw Code local artifacts
-.claw/settings.local.json
-.claw/sessions/
-.clawhip/
-status-help.txt
+Nothing needs to be added to .gitignore since only a markdown documentation file (WORKFLOW.md) was added, which doesn't fall under any of the categories that should be ignored.
